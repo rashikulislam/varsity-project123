@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Gym Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="logo">
+      <img src="images/logo.png" alt="The Gym Store Logo">
+    </div>
+    <div class="menu">
+      <button id="menuToggle">☰ Menu</button>
+      <nav id="popupMenu" class="hidden">
+        <ul>
+          <li class="dropdown">Upcoming Gym Product
+            <ul class="submenu">
+              <li>Treadmill</li>
+              <li>Stationary Bike</li>
+              <li>Barbell</li>
+              <li>Dumbbell</li>
+              <li>Cable Machine</li>
+              <li>Supplement</li>
+            </ul>
+          </li>
+          <li class="dropdown">Regular Gym Product
+            <ul class="submenu">
+              <li>Treadmill</li>
+              <li>Stationary Bike</li>
+              <li>Barbell</li>
+              <li>Dumbbell</li>
+              <li>Cable Machine</li>
+              <li>Supplement</li>
+            </ul>
+          </li>
+          <li class="dropdown">Discount Gym Product
+            <ul class="submenu">
+              <li>Treadmill</li>
+              <li>Stationary Bike</li>
+              <li>Barbell</li>
+              <li>Dumbbell</li>
+              <li>Cable Machine</li>
+              <li>Supplement</li>
+            </ul>
+          </li>
+          <li>About</li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Center Message -->
+  <section class="center-banner">
+    <h1>Feel Pain Grow Gain</h1>
+    <p id="datetime"></p>
+  </section>
+
+  <!-- Image Slider -->
+  <section class="slider">
+    <img id="sliderImage" src="images/slider1.jpg" alt="Gym Product Slider">
+  </section>
+
+  <!-- Product Gallery -->
+  <section class="product-gallery">
+    <h2>Our Gym Products</h2>
+    <div class="products">
+      <div class="product">
+        <img src="images/product/protin.jpg" alt="protin">
+        <p>protin - $499</p>
+      </div>
+      <div class="product">
+        <img src="images/product/leg crul.jpg" alt="leg crul">
+        <p>legcrul - $99</p>
+      </div>
+	  <div class="product">
+        <img src="images/product/leg.jpg" alt="leg">
+        <p>leg - $99</p>
+      </div>
+	  <div class="product">
+        <img src="images/product/lower back.jpg" alt="lower back">
+        <p>lowerback - $299</p>
+      </div>
+	  <div class="product">
+        <img src="images/product/biceps.jpg" alt="biceps">
+        <p>biceps - $919</p>
+      </div>
+      <!-- Add more as needed -->
+    </div>
+  </section>
+
+  <!-- SMS Contact Form -->
+  <section class="contact">
+    <h2>Send us a Message</h2>
+    <form id="smsForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="number" placeholder="Your Phone Number" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send SMS</button>
+    </form>
+    <p id="smsStatus"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
